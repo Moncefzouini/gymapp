@@ -1,0 +1,101 @@
+{
+  "type": "object",
+  "properties": {
+    "dietType": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "meals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "dayOfWeek": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 7
+          },
+          "timeOfDay": {
+            "type": "string",
+            "enum": [
+              "Petit-déjeuner",
+              "Déjeuner",
+              "Dîner"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "foods": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "quantity": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 1000
+                },
+                "calories": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "protein": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "carbs": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "fats": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "fiber": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "name",
+                "quantity",
+                "calories",
+                "protein",
+                "carbs",
+                "fats",
+                "fiber"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "dayOfWeek",
+          "timeOfDay",
+          "name",
+          "foods"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "dietType",
+    "meals"
+  ],
+  "additionalProperties": false
+}

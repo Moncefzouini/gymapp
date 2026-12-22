@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+  <persistence-unit name="GymAppPU" transaction-type="RESOURCE_LOCAL">
+    <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+    <class>ma.gymapp.model.User</class>
+    <class>ma.gymapp.model.UserProfile</class>
+    <class>ma.gymapp.model.WorkoutPlan</class>
+    <class>ma.gymapp.model.Exercise</class>
+    <class>ma.gymapp.model.WorkoutExercise</class>
+    <class>ma.gymapp.model.MealPlan</class>
+    <class>ma.gymapp.model.MealPlanMeal</class>
+    <class>ma.gymapp.model.Meal</class>
+    <class>ma.gymapp.model.MealFoodItem</class>
+    <class>ma.gymapp.model.FoodItem</class>
+    <class>ma.gymapp.model.NutritionInfo</class>
+    <class>ma.gymapp.model.ProgressTracker</class>
+    <properties>
+      <property name="hibernate.hbm2ddl.auto" value="validate"/>
+    </properties>
+  </persistence-unit>
+</persistence>

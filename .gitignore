@@ -1,0 +1,7 @@
+target/
+config/*.properties
+.env
+.runtime/
+*.log
+.idea/
+*.iml

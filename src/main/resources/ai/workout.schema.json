@@ -1,0 +1,86 @@
+{
+  "type": "object",
+  "properties": {
+    "days": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "day": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          },
+          "focus": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "exercises": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "muscleGroup": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                },
+                "sets": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 6
+                },
+                "reps": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 50
+                },
+                "restTimeSec": {
+                  "type": "integer",
+                  "minimum": 15,
+                  "maximum": 300
+                },
+                "caloriesPerRep": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 10
+                }
+              },
+              "required": [
+                "name",
+                "muscleGroup",
+                "description",
+                "sets",
+                "reps",
+                "restTimeSec",
+                "caloriesPerRep"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "day",
+          "focus",
+          "exercises"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "days"
+  ],
+  "additionalProperties": false
+}

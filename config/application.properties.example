@@ -1,0 +1,8 @@
+# Copier ce fichier sous le nom application.properties.
+db.url=jdbc:sqlserver://localhost;instanceName=SQLEXPRESS;databaseName=GymAppEtudiant;encrypt=true;trustServerCertificate=true;integratedSecurity=true
+db.user=
+db.password=
+server.port=8085
+admin.email=admin@gymapp.local
+admin.password=
+ai.gemini.model=gemini-3.5-flash-lite
